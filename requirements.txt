@@ -1,4 +1,12 @@
-langgraph==0.2.0
-langchain-core==0.3.0
-twilio==9.0.0
-python-dotenv==1.0.1
+# Core
+langgraph>=0.2          # agent graph (a built-in fallback runner is used if missing)
+twilio>=9.0             # WhatsApp / SMS alerts + webhook signature validation
+python-dotenv>=1.0      # loads .env
+cryptography>=42        # Fernet-encrypted incident timelines
+rich>=13                # terminal UI for the demo
+
+# Optional: Claude-written alert summaries (NARRATOR=claude)
+anthropic>=1.0
+
+# Tests
+pytest>=8
